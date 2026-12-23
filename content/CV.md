@@ -1,65 +1,61 @@
 ---
-title: CV — Administratrice systèmes et réseaux
+title: CV — Administratrice d'infrastructures sécurisées
 ---
 
-**Administratrice systèmes et réseaux, orientée sécurité** · en fin de formation au titre professionnel *Administratrice d'infrastructures sécurisées* (RNCP 37680, niveau 6).
+**Sophie Salès** · Arles · [LinkedIn](https://www.linkedin.com/in/sales-sophie/) · Anglais A2
 
-Après plus de vingt ans dans la communication, la PAO puis la création de ma propre entreprise, je me suis reconvertie dans la cybersécurité. Je cherche un poste en **CDI à partir de février 2027**, autour d'Arles, Nîmes, Marseille, Montpellier ou Toulouse.
+En fin de formation au titre professionnel **Administratrice d'infrastructures sécurisées** (RNCP 37680, niveau 6). Après plus de 20 ans en communication, PAO et gestion d'entreprise, j'ai choisi la cybersécurité. Je recherche un poste en **CDI à partir de février 2027**, autour d'Arles, Nîmes, Marseille, Montpellier ou Toulouse.
 
-🔗 [LinkedIn](https://www.linkedin.com/in/sales-sophie/) · 🧪 [[index|Mon homelab documenté]]
+🧪 Mon travail pratique est documenté pas à pas dans mon [[index|homelab]].
 
-## Compétences
+## Compétences techniques
 
-| Systèmes et réseaux | Sécurité |
-|---|---|
-| Windows Server, Active Directory | Pare-feu et segmentation (OPNsense, VLAN) |
-| Linux (Debian) | PKI et certificats (step-ca, ACME) |
-| Virtualisation (Proxmox VE, vSphere) | Durcissement, MFA, accès par clé SSH |
-| Réseaux TCP/IP, DNS, DHCP | Sauvegarde et restauration (PBS, Veeam, TrueNAS) |
-| Supervision (Zabbix, Uptime Kuma) | VPN (Tailscale) |
-| Docker | Bonnes pratiques de cybersécurité |
-
-**Savoir-faire de gérante** : pilotage de projets, procédures qualité, respect des délais et des coûts, dialogue avec les clients et les fournisseurs.
+| Domaine | Ce que je sais faire | Où je l'ai pratiqué |
+|---|---|---|
+| **Réseaux** | TCP/IP, modèle OSI, VLAN, DHCP, DNS, VPN | Formation (Cisco Packet Tracer), homelab (OPNsense, Tailscale) |
+| **Pare-feu et segmentation** | Règles par alias, refus par défaut, cloisonnement des VLAN | Homelab (OPNsense) |
+| **Systèmes** | GNU/Linux (Debian), Windows Server, Active Directory, GPO | Formation, homelab |
+| **Virtualisation** | Proxmox VE, VMware vSphere, VirtualBox, conteneurs LXC et Docker | Formation, stage, homelab |
+| **Sécurité des systèmes** | Durcissement SSH et pare-feu (iptables), protection contre la force brute (fail2ban, port-knocking), MFA, accès par clé | Formation, homelab |
+| **PKI et certificats** | PKI interne, ACME, Let's Encrypt, cycle de vie des certificats (émission, renouvellement, révocation), outil CLM | Stage, homelab (step-ca) |
+| **Sauvegarde et restauration** | Stratégie 3-2-1, sauvegardes chiffrées, tests de restauration, PRA | Formation (Veeam, TrueNAS), stage, homelab (Proxmox Backup Server) |
+| **Supervision** | Zabbix (agent, SNMP, alertes), Uptime Kuma | Formation, homelab |
+| **Scripting** | Bash, PowerShell, Python | Formation |
+| **Méthodes et normes** | ITIL, GLPI, notions de NIS2 et d'ISO 27001, pentesting | Formation |
 
 ## Expérience
 
-### Stagiaire administratrice systèmes et réseaux — Mairie d'Arles (DSI, Service Infrastructures)
-*10/2026 – 01/2027*
-- Sujet : la **gestion des certificats** et la PKI de la collectivité
-- Mise en application des certificats sur une plateforme web
-- Environnement : vSphere, Fortinet, bastion Wallix, Zabbix, Veeam, EDR, SIEM
+### Stagiaire administratrice systèmes et réseaux — Mairie d'Arles (DSI)
+*Octobre 2026 – janvier 2027*
 
-### Gérante fondatrice — La Savonnerie Écume
-*05/2019 – 12/2026*
-- Création et gestion d'une entreprise et d'un laboratoire cosmétique, pilotage des projets
-- Mise en conformité avec la norme ISO 22716 (Bonnes Pratiques de Fabrication) et les procédures qualité et sécurité
-- Formulation et fabrication de cosmétiques biologiques
-- Site web et référencement, supports de communication, packaging
+Sécurisation d'une plateforme web au sein d'une infrastructure complexe et distribuée, dans une démarche Zero Trust :
+- **Gestion des certificats** : PKI interne, Let's Encrypt, intégration et paramétrage
+- Analyse des risques liés à l'exposition de la plateforme à Internet
+- Évaluation des mécanismes de sécurité existants et renforcement de l'architecture Zero Trust
+- Amélioration de la stratégie de sauvegarde 3-2-1-1-0 multi-sites
+- Vérification de l'efficacité du PRA par des scénarios de restauration
+- Amélioration de la supervision et de la détection des incidents
 
-### Responsable de rayon — Biocoop Camargue
-*02/2016 – 04/2019*
-- Gestion des stocks et conseil à la clientèle
+### Gérante fondatrice — La Savonnerie Écume, Arles
+*Mai 2019 – aujourd'hui*
+- Création et gestion d'une PME et d'un laboratoire cosmétique, gestion de projets
+- Mise en conformité avec la norme ISO 22716, les Bonnes Pratiques de Fabrication et les procédures qualité et sécurité
+- Création du site web et référencement (SEO)
 
-### Responsable d'atelier — Atelier de reprographie
-*03/2012 – 12/2016*
-- Supports de communication print et web, conduite des machines de production
-- Gestion autonome des projets clients, dans le respect des délais et des coûts
-
-### Infographiste — Copy and Co
-*01/2003 – 12/2012*
-- Création de supports de communication, gestion de projets clients, PAO
-
-### Responsable communication — Motor Development International
-*01/2000 – 12/2002*
-- Stratégie de communication et relations presse
+### Parcours antérieur (2000 – 2019)
+Communication, infographie et PAO, gestion d'atelier de reprographie, responsable de rayon. Ces postes m'ont appris à gérer des projets clients sous contrainte de délais et de coûts, en autonomie.
 
 ## Formation
 
-- **Administratrice d'infrastructures sécurisées** — École O'Clock, titre RNCP 37680 (niveau 6), examen en janvier 2027
-- Université des Saveurs et Senteurs
-- DEUG STAPS
-- Baccalauréat
+- **2026 – 2027 · École O'Clock** — Titre professionnel *Administrateur d'infrastructures sécurisées*, niveau 6 (Bac +4), RNCP 37680 · examen en janvier 2027
+- **2016 · Université des Saveurs et Senteurs**, Forcalquier — Réglementation cosmétique, laboratoire selon ISO 22716 et BPF
+- **1996 – 1998 · DEUG STAPS**, faculté des sciences de Luminy, Marseille
+- **1996 · Baccalauréat** Action et communication commerciale
 
-## Projet personnel
+## Savoir-être
 
-Un **homelab** complet, construit et documenté pas à pas : Proxmox, OPNsense et VLAN, PKI interne, sauvegardes chiffrées et testées, supervision. → [[index|Voir le homelab]]
+Rigueur et organisation · Analyse des besoins · Autonomie et initiative · Capacité d'adaptation · Sens des responsabilités · Curiosité technologique
+
+## Centres d'intérêt
+
+Veille technologique et cybersécurité · Plongée sous-marine · Écologie et environnement · Photographie
