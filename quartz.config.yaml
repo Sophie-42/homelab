@@ -1,0 +1,21 @@
+extends: default
+configuration:
+  pageTitle: Homelab — infrastructure sécurisée
+  locale: fr-FR
+  baseUrl: sophie-42.github.io/homelab
+  analytics: null
+  theme:
+    colors:
+      lightMode:
+        secondary: "#0b7a2a"
+        tertiary: "#119a3a"
+      darkMode:
+        light: "#050b06"
+        lightgray: "#1d3322"
+        gray: "#6f9f7a"
+        darkgray: "#cfe8d4"
+        dark: "#eafff0"
+        secondary: "#3ddc6b"
+        tertiary: "#00ff41"
+        highlight: rgba(0, 255, 65, 0.08)
+        textHighlight: "#00ff4155"
