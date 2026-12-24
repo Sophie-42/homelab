@@ -392,7 +392,7 @@ curl -s https://cert.cyber.gouv.fr/actualite/feed/ | grep -oE "<pubDate>[^<]*"
 
 **Fond** : image `homarr-fond-matrix.png` (pluie de caractères verts sur noir, créée pour le lab, libre de droits) importée avec le bouton **⬆** ; **Fixe**, **Couvrir**, **Pas de répétition**. Image volontairement sombre pour garder les widgets lisibles.
 
-
+![[homarr-fond-matrix.png]]
 
 **Apparence** :
 | Champ | Valeur | Pourquoi |

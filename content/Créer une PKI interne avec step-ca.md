@@ -935,6 +935,7 @@ pvenode cert info                    # certificat pveproxy : émetteur et dates
 
 ## Voir aussi
 
+- [[Tester la restauration de la PKI depuis Proxmox Backup Server]] — restauration testée de la CA depuis PBS
 - [[Tester l'expiration, le renouvellement et la révocation d'un certificat ACME]] — test complet du cycle de vie d'un certificat
 - [[Installer Pi-hole dans un LXC Proxmox]] — étape 8 : certificat ACME pour Pi-hole (acme.sh, mode webroot)
 - [[Installer Homarr dans une VM Docker sur Proxmox]] — étape 13 : certificat ACME via Caddy (reverse proxy)

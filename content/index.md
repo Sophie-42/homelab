@@ -30,7 +30,7 @@ Chaque fiche décrit une manipulation réellement faite sur le lab : les command
 |---|---|---|
 | 1 | Proxmox VE sécurisé (MFA, mises à jour, pare-feu, SSH par clé) | ✅ |
 | 2 | Réseau : OPNsense, VLAN, Pi-hole, Tailscale | ✅ |
-| 3 | Sauvegardes : Proxmox Backup Server, chiffrement, test de restauration | ✅ |
+| 3 | Sauvegardes : Proxmox Backup Server, chiffrement, tests de restauration (dont la PKI) | ✅ |
 | 4 | PKI interne (step-ca, ACME) · Vaultwarden | ✅ PKI · ⏳ Vaultwarden |
 | 5 | Supervision : Zabbix, Uptime Kuma, Homarr · Wazuh | ✅ · ⏳ Wazuh |
 | 6 et + | Active Directory, lab d'attaque, services, automatisation | ⏳ |
@@ -66,6 +66,7 @@ Chaque fiche décrit une manipulation réellement faite sur le lab : les command
 ### PKI et certificats
 - [[Créer une PKI interne avec step-ca]]
 - [[Tester l'expiration, le renouvellement et la révocation d'un certificat ACME]]
+- [[Tester la restauration de la PKI depuis Proxmox Backup Server]]
 
 ### Supervision et tableau de bord
 - [[Installer Zabbix 8.0 dans une VM Debian]]

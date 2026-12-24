@@ -282,6 +282,7 @@ Support actuel : clé USB **Kingston DataTraveler G3 16 Go** dédiée (en attend
 
 ## Voir aussi
 
+- [[Tester la restauration de la PKI depuis Proxmox Backup Server]] — test de restauration d'un service critique
 - [[Démarrer OPNsense automatiquement après une coupure de courant]]
 - [[Résoudre les noms home.arpa du lab]]
 - Vérifier l'empreinte SHA256 d'une image ISO
