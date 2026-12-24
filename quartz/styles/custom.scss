@@ -122,3 +122,49 @@ article img {
     background: rgba(0, 255, 65, 0.05);
   }
 }
+
+// 10. Carte de profil (callout [!profil]) avec boutons CV et LinkedIn
+.callout[data-callout="profil"] {
+  --color: 0, 255, 65;
+  border: 1px solid rgba(0, 255, 65, 0.45);
+  background: linear-gradient(135deg, rgba(0, 255, 65, 0.10), rgba(0, 255, 65, 0.02));
+  box-shadow: 0 0 22px rgba(0, 255, 65, 0.12);
+  .callout-title {
+    font-size: 1.2rem;
+    color: #eafff0;
+    text-shadow: 0 0 10px rgba(0, 255, 65, 0.35);
+  }
+  .callout-icon {
+    display: none;
+  }
+  .callout-content p:last-child {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 0.6rem;
+  }
+  .callout-content p:last-child a {
+    display: inline-block;
+    padding: 0.55rem 1.2rem;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+    border: 1px solid rgba(0, 255, 65, 0.6);
+    color: #eafff0;
+    background: rgba(0, 255, 65, 0.08);
+    transition: background 0.2s ease, box-shadow 0.2s ease;
+    &:hover {
+      background: rgba(0, 255, 65, 0.2);
+      box-shadow: 0 0 14px rgba(0, 255, 65, 0.35);
+    }
+  }
+  // le bouton CV, principal, plein
+  .callout-content p:last-child a.internal {
+    background: #00c832;
+    color: #031a08;
+    border-color: #00ff41;
+    &:hover {
+      background: #00ff41;
+    }
+  }
+}

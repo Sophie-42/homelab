@@ -4,7 +4,10 @@ title: Homelab — infrastructure sécurisée
 
 Ce site présente le **homelab** que je construis pendant ma reconversion vers le titre professionnel **Administratrice d'infrastructures sécurisées** (RNCP 37680).
 
-👩‍💻 **[[CV|Mon CV]]** · [LinkedIn](https://www.linkedin.com/in/sales-sophie/)
+> [!profil] Sophie Salès — Administratrice d'infrastructures sécurisées
+> En fin de formation (RNCP 37680, niveau 6) · **disponible pour un CDI dès février 2027** · Arles, Nîmes, Marseille, Montpellier, Toulouse
+>
+> [[CV|📄 Voir mon CV]] [💼 LinkedIn](https://www.linkedin.com/in/sales-sophie/)
 
 Chaque fiche décrit une manipulation réellement faite sur le lab : les commandes, les captures, et surtout **le pourquoi** de chaque choix.
 
