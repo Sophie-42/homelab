@@ -1,0 +1,107 @@
+@use "./variables.scss" as *;
+
+// ─── Style Matrix discret ───────────────────────────────────────────
+// Pluie de caractères en fond, titres lumineux, curseur clignotant,
+// liens néon, lignes de balayage légères. Tout est en CSS (aucun script)
+// et les animations s'arrêtent si le système demande moins d'animations.
+
+$neon: #00ff41;
+$neon-doux: rgba(0, 255, 65, 0.35);
+
+// 1. Pluie Matrix en fond, très atténuée, qui défile lentement
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: url("static/matrix-rain.png");
+  background-repeat: repeat;
+  background-size: 720px 1440px;
+  opacity: 0.09;
+  animation: pluie 90s linear infinite;
+  // fondu vers le centre : la pluie reste sur les bords, le texte reste net
+  mask-image: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.25) 0%, #000 75%);
+  -webkit-mask-image: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.25) 0%, #000 75%);
+}
+
+@keyframes pluie {
+  from { background-position: 0 0; }
+  to { background-position: 0 1440px; }
+}
+
+// 2. Lignes de balayage d'écran cathodique, à peine visibles
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0,
+    rgba(0, 0, 0, 0) 2px,
+    rgba(0, 0, 0, 0.12) 3px
+  );
+}
+
+// 3. Titre du site : halo néon et curseur de terminal
+.page-title a {
+  text-shadow: 0 0 12px $neon-doux;
+  &::after {
+    content: "_";
+    margin-left: 0.1em;
+    color: $neon;
+    animation: curseur 1.1s steps(1) infinite;
+  }
+}
+
+@keyframes curseur {
+  50% { opacity: 0; }
+}
+
+// 4. Titres des pages : léger halo, trait lumineux sous les h2
+article h1,
+.article-title {
+  text-shadow: 0 0 18px rgba(0, 255, 65, 0.25);
+}
+
+article h2 {
+  text-shadow: 0 0 10px rgba(0, 255, 65, 0.18);
+  padding-bottom: 0.25em;
+  background: linear-gradient(90deg, $neon-doux, transparent 70%) bottom left / 100% 1px no-repeat;
+}
+
+// 5. Liens : s'allument au survol
+a.internal,
+a.external {
+  transition: text-shadow 0.2s ease, background-color 0.2s ease;
+  &:hover {
+    text-shadow: 0 0 8px $neon-doux;
+  }
+}
+
+// 6. Blocs de code et tableaux : bordure verte et lueur discrète
+pre,
+.table-container {
+  border: 1px solid rgba(0, 255, 65, 0.18);
+  box-shadow: 0 0 14px rgba(0, 255, 65, 0.06);
+}
+
+// 7. Images des fiches : cadre fin, lueur au survol
+article img {
+  border: 1px solid rgba(0, 255, 65, 0.15);
+  border-radius: 6px;
+  transition: box-shadow 0.3s ease;
+  &:hover {
+    box-shadow: 0 0 18px rgba(0, 255, 65, 0.18);
+  }
+}
+
+// 8. Accessibilité : on coupe tout mouvement si demandé par le système
+@media (prefers-reduced-motion: reduce) {
+  body::before,
+  .page-title a::after {
+    animation: none;
+  }
+}
