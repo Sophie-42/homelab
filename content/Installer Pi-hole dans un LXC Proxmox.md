@@ -242,7 +242,7 @@ echo | openssl s_client -connect pihole.home.arpa:443 -servername pihole.home.ar
 crontab -l | grep acme
 ```
 - `openssl s_client` se connecte comme un navigateur et affiche le certificat **réellement servi**.
-- La tâche cron passe 4 fois par jour (01:13, 07:13, 13:13, 19:13) ; acme.sh ne renouvelle qu'à l'approche de l'échéance (environ 60 jours), puis relance Pi-hole grâce à la `reloadcmd`.
+- La tâche cron passe 4 fois par jour (01:13, 07:13, 13:13, 19:13) ; acme.sh renouvelle environ 30 jours après l'émission, soit quand il reste environ 60 jours (date visible avec `acme.sh --list`, colonne *Renew*), puis relance Pi-hole grâce à la `reloadcmd`. Les autres clients du lab attendent qu'il ne reste que 30 jours : chaque client a son propre seuil.
 
 ![[pih-https-04-verification.png]]
 *Pi-hole actif ; certificat émis par la CA intermédiaire du lab pour `pihole.home.arpa`, valable 90 jours ; tâche de renouvellement en place.*
