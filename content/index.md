@@ -37,6 +37,8 @@ Chaque fiche décrit une manipulation réellement faite sur le lab : les command
 | 4 | PKI interne (step-ca, ACME) · Vaultwarden | ✅ PKI · ⏳ Vaultwarden |
 | 5 | Supervision : Zabbix, Uptime Kuma, Homarr · Wazuh | ✅ · ⏳ Wazuh |
 | 6 et + | Active Directory, lab d'attaque, services, automatisation | ⏳ |
+| À venir | IA en local, hébergée dans le lab (sans cloud) | ⏳ |
+| À venir | Poste de travail Linux futuriste (Fedora + Hyprland) | ⏳ |
 
 ## Les fiches
 
