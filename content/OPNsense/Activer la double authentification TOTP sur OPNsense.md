@@ -107,6 +107,11 @@ Le code change toutes les 30 secondes : utiliser un code qui vient d'apparaître
 | Échec avec le code + mot de passe | Code expiré, ou code d'une autre entrée de l'application | Attendre un nouveau code, vérifier l'entrée « OPNsense – root » |
 | Interface injoignable après plusieurs échecs | Adresse source bloquée 1 h par la protection anti-force brute (alias `sshlockout`) | **Pare-feu → Diagnostics → Alias → sshlockout** : supprimer l'adresse |
 | Codes toujours refusés | Heure d'OPNsense décalée | Vérifier l'heure du tableau de bord (NTP) |
+| Testeur réussi, mais connexion refusée ; le journal **Système → Fichiers journaux → Audit** indique `OPNsense\Auth\Local` | L'interface web utilise encore *Local Database* : elle reçoit « code + mot de passe » alors qu'elle attend le mot de passe seul | **Système → Paramètres → Administration → Authentification** : **Serveur** = `TOTP local` seul (retirer *Local Database*) → **Enregistrer** tout en bas de la page |
+| Blocage dès le premier essai, adresse `10.10.20.1` dans `sshlockout` | Les échecs précédents sont comptés ; les connexions à l'interface arrivent par l'adresse d'OPNsense sur SERVERS | **Pare-feu → Diagnostics → Alias → sshlockout** → **Vider**, corriger la cause, puis un seul essai |
+
+> [!question] Pourquoi lire le journal Audit
+> Il indique quel mécanisme a vérifié la connexion (`Local` ou `TOTP`) : c'est le moyen le plus rapide de voir si le réglage du serveur d'authentification a bien été enregistré.
 
 ## Définitions
 - **2FA / MFA** : authentification par deux facteurs (mot de passe + objet possédé).
