@@ -36,11 +36,10 @@ Chaque fiche décrit une manipulation réellement faite sur le lab : les command
 | 3 | Sauvegardes : Proxmox Backup Server, chiffrement, tests de restauration (dont la PKI) | ✅ |
 | 4 | PKI interne (step-ca, ACME) · Vaultwarden | ✅ PKI · ⏳ Vaultwarden |
 | 5 | Supervision : Zabbix, Uptime Kuma, Homarr · Wazuh | ✅ · ⏳ Wazuh |
-| 6 et + | Active Directory, lab d'attaque, services, automatisation | ⏳ |
-| À venir | IA en local, hébergée dans le lab (sans cloud) — le « cerveau » du SOC assisté | ⏳ |
-| À venir | Sécurité active : WAF (Coraza + OWASP CRS), mini-SOC, machine d'attaque pilotée par IA | ⏳ |
-| À venir | SOC assisté par IA : analyse et parades proposées, validation humaine (Wazuh + IA locale + SOAR) | ⏳ |
-| À venir | Poste de travail Linux futuriste (Fedora + Hyprland) | ⏳ |
+| 6 | IA en local, hébergée dans le lab (sans cloud), sur un mini PC dédié | ⏳ |
+| 7 | SOC assisté par IA : WAF (Coraza + OWASP CRS), mini-SOC, analyse et parades proposées par l'IA, validation humaine (Wazuh + IA locale + SOAR) | ⏳ |
+| 8 | Lab d'attaque : machine Kali pilotée par IA (VLAN ATTAQUE) | ⏳ |
+| 9 et + | Active Directory, services, automatisation, poste de travail Linux futuriste (Fedora + Hyprland) | ⏳ |
 
 ## Les fiches
 
